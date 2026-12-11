@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T02:42:37Z",
+  "updatedAt": "2026-12-11T05:36:25Z",
   "quotes": [
     {
       "id": "atlas",
       "name": "Banco Atlas",
       "url": "https://www.bancoatlas.com.py/web",
       "sale": 6450,
-      "observedAt": "2026-12-10T02:42:37Z",
+      "observedAt": "2026-12-11T05:36:25Z",
       "status": "available"
     },
     {
@@ -19,13 +19,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-12-02",
-      "quotes": {
-        "atlas": 6470,
-        "ueno": 6080
-      }
-    },
     {
       "date": "2026-12-03",
       "quotes": {
@@ -63,6 +56,13 @@
     },
     {
       "date": "2026-12-09",
+      "quotes": {
+        "atlas": 6450,
+        "ueno": 6080
+      }
+    },
+    {
+      "date": "2026-12-11",
       "quotes": {
         "atlas": 6450,
         "ueno": 6080
