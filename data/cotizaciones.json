@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T05:45:04Z",
+  "updatedAt": "2026-12-16T20:54:52Z",
   "quotes": [
     {
       "id": "atlas",
       "name": "Banco Atlas",
       "url": "https://www.bancoatlas.com.py/web",
-      "sale": 6470,
-      "observedAt": "2026-12-16T05:45:04Z",
+      "sale": 6450,
+      "observedAt": "2026-12-16T20:54:52Z",
       "status": "available"
     },
     {
@@ -64,7 +64,7 @@
     {
       "date": "2026-12-16",
       "quotes": {
-        "atlas": 6470,
+        "atlas": 6450,
         "ueno": 6080
       }
     }
